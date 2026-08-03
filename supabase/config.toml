@@ -1,0 +1,7 @@
+# Minimal Supabase project config. The Supabase CLI can regenerate a full
+# version with `supabase init`. project_id is the local project name.
+project_id = "hdsbiz4"
+
+[db]
+# Postgres major version used by the hosted project.
+major_version = 15
